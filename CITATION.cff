@@ -4,8 +4,8 @@ type: software
 title: "WJob: 催化剂研究辅助工具集"
 version: 0.1.0
 date-released: 2024-12-11
-url: "https://github.com/wukai011217/git1"
-repository-code: "https://github.com/wukai011217/git1"
+url: "https://github.com/GongGroup/wjob"
+repository-code: "https://github.com/GongGroup/wjob"
 abstract: "一个用于催化剂研究的综合工具集，提供从数据收集、处理到分析的完整工作流程，包括结构分析、机器学习预测、数据可视化和不确定性估计等功能。"
 keywords:
   - "催化剂"
@@ -30,5 +30,5 @@ preferred-citation:
       affiliation: "ECUST"
       email: "Y20230047@mail.ecust.edu.cn"
   year: 2024
-  url: "https://github.com/wukai011217/git1"
+  url: "https://github.com/GongGroup/wjob"
   # 注意：相关学术文章正在审稿中，发表后将更新引用信息

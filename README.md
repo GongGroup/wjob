@@ -40,8 +40,8 @@
 1. **克隆仓库**
 
 ```bash
-git clone https://github.com/wukai011217/git1.git
-cd git1
+git clone https://github.com/GongGroup/wjob.git
+cd wjob
 ```
 
 1. **创建虚拟环境（推荐）**
